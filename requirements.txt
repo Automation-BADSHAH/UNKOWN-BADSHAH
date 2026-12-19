@@ -3,4 +3,5 @@ pandas
 requests
 tzdata
 dukascopy-python==4.0.1
-git+https://github.com/StreamAlpha/tvdatafeed.git
+tvdatafeed-enhanced
+websocket-client
