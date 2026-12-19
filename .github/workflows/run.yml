@@ -30,9 +30,6 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
-      - name: TradingView source (sirf jab DATA_SOURCE=tradingview)
-        if: env.DATA_SOURCE == 'tradingview'
-        run: pip install git+https://github.com/rongardF/tvdatafeed.git
       - name: Run indicator
         run: python indicator.py
         env:
